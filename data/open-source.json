@@ -15,6 +15,11 @@
     "description": "Like Next.js, but for CLI apps"
   },
   {
+    "href": "https://act.cool",
+    "label": "act.cool",
+    "description": "Community and learning platform for drama school applicants"
+  },
+  {
     "href": "https://yieldstar.notation.dev",
     "label": "yieldstar",
     "description": "A durable workflow engine for generator functions"
